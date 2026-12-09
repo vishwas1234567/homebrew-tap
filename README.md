@@ -5,9 +5,14 @@ in a repository whose name starts with `homebrew-`, so `brew tap vishwas1234567/
 
 ```bash
 brew tap vishwas1234567/tap
+brew trust --formula vishwas1234567/tap/axyvora-ml
 brew install axyvora-ml
 axyvora --version
 ```
+
+Current Homebrew (7.0.20 was checked) refuses to load formulae from a tap until you trust them;
+`brew trust --formula` trusts this one formula. If your Homebrew has no `brew trust` command, skip
+that line.
 
 ## What the formula does
 
